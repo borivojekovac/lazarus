@@ -1,0 +1,8 @@
+# ASTERION LOCAL TTY MIRROR
+# recovered from /var/tmp/vale/.ttyrec/0095
+
+[2177-11-03T02:05:44.010Z] tty: /dev/pts/4 opened by uid=1007(mvale)
+[2177-11-03T02:05:47.771Z] $ ./terminal.py login --username mvale
+[2177-11-03T02:05:49.099Z] secret: ********
+[2177-11-03T02:05:49.332Z] response: invalid identity
+[2177-11-03T02:05:58.998Z] note: old systems like names exactly, not badges

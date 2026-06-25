@@ -1,0 +1,8 @@
+# ASTERION LOCAL TTY MIRROR
+# recovered from /var/tmp/vale/.ttyrec/0093
+
+[2177-11-03T01:52:19.331Z] tty: /dev/pts/1 opened by uid=1007(mvale)
+[2177-11-03T01:52:22.100Z] $ ./terminal.py logs
+[2177-11-03T01:52:22.101Z] response: missing session
+[2177-11-03T01:52:44.998Z] local note: login first, then ask what the gate remembers
+[2177-11-03T01:53:03.182Z] auth recorder: no cleartext secret captured

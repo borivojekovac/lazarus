@@ -1,0 +1,7 @@
+# UPLINK NOISE BUFFER 002
+
+ring=C carrier=unstable window=2177-11-03T02:20Z
+credential cache empty
+manual seal cache redacted
+ORISON carrier bleed: the station is lighter without voices
+checksum mismatch at offsets 8, 13, 21

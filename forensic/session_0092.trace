@@ -1,0 +1,9 @@
+# ASTERION LOCAL TTY MIRROR
+# recovered from /var/tmp/vale/.ttyrec/0092
+
+[2177-11-03T01:46:45.551Z] tty: /dev/pts/3 opened by uid=1007(mvale)
+[2177-11-03T01:46:51.019Z] $ cat /tmp/operator_notes.txt
+[2177-11-03T01:46:51.020Z] operator: do not trust prompts that ask plainly
+[2177-11-03T01:46:51.021Z] credential envelope still locked
+[2177-11-03T01:46:51.022Z] phrase cache: REDACTED BY LOCAL MIRROR
+[2177-11-03T01:47:01.883Z] ORISON: every obvious door has teeth

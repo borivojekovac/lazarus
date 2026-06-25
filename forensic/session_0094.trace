@@ -1,0 +1,9 @@
+# ASTERION LOCAL TTY MIRROR
+# recovered from /var/tmp/vale/.ttyrec/0094
+
+[2177-11-03T01:59:01.021Z] tty: /dev/pts/5 opened by uid=1007(mvale)
+[2177-11-03T01:59:04.300Z] $ grep -R pass /mnt/ring-c/spool
+[2177-11-03T01:59:04.301Z] bypass valve: manual
+[2177-11-03T01:59:04.302Z] passage seal: jammed
+[2177-11-03T01:59:04.303Z] compass drift: severe
+[2177-11-03T01:59:04.304Z] no usable identity phrase in spool

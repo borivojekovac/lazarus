@@ -1,0 +1,7 @@
+# UPLINK NOISE BUFFER 001
+
+ring=C carrier=unstable window=2177-11-03T02:00Z
+AUTH? no packet lock
+PASS? pressure wave, not a token
+operator names observed: vale, harrow, singh
+checksum mismatch at offsets 17, 31, 44

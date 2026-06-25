@@ -1,0 +1,9 @@
+# ASTERION LOCAL TTY MIRROR
+# recovered from /var/tmp/vale/.ttyrec/0096
+
+[2177-11-03T02:10:03.810Z] tty: /dev/pts/6 opened by uid=1007(mvale)
+[2177-11-03T02:10:07.120Z] $ cat emergency_seals.txt
+[2177-11-03T02:10:07.121Z] seal A: vacuum under candlelight
+[2177-11-03T02:10:07.122Z] seal B: seventeen hatches unlatched
+[2177-11-03T02:10:07.123Z] local note: poetry is not a token until normalized
+[2177-11-03T02:10:19.451Z] response: no request sent

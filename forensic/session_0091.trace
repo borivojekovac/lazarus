@@ -1,0 +1,9 @@
+# ASTERION LOCAL TTY MIRROR
+# recovered from /var/tmp/vale/.ttyrec/0091
+
+[2177-11-03T01:41:08.111Z] tty: /dev/pts/2 opened by uid=1007(mvale)
+[2177-11-03T01:41:11.006Z] $ ./terminal.py login --base-url https://lazarus-gate.example --username repair
+[2177-11-03T01:41:12.880Z] secret: ********
+[2177-11-03T01:41:13.002Z] response: invalid identity
+[2177-11-03T01:42:03.201Z] note: pass through ring C failed, not an auth issue
+[2177-11-03T01:42:05.712Z] checksum warning: seal buffer truncated

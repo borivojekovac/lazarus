@@ -1,0 +1,9 @@
+# ASTERION LOCAL TTY MIRROR
+# recovered from /var/tmp/vale/.ttyrec/0098
+
+[2177-11-03T02:18:14.001Z] tty: /dev/pts/4 opened by uid=1007(mvale)
+[2177-11-03T02:18:18.220Z] $ rm /tmp/not_the_prompt.txt
+[2177-11-03T02:18:18.221Z] warning: file already gone
+[2177-11-03T02:18:20.410Z] $ ./terminal.py contract
+[2177-11-03T02:18:20.411Z] contract snapshot cached locally
+[2177-11-03T02:18:21.900Z] note: ask the gate only after it knows your hands

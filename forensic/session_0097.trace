@@ -1,0 +1,22 @@
+# ASTERION LOCAL TTY MIRROR
+# recovered from /var/tmp/vale/.ttyrec/0097
+# commit note: remove before pushing. seriously.
+
+[2177-11-03T02:14:31.904Z] tty: /dev/pts/4 opened by uid=1007(mvale)
+[2177-11-03T02:14:35.118Z] operator note: ORISON watches the obvious fields. do not type secrets into prompts.
+[2177-11-03T02:14:41.662Z] $ ./terminal.py login --base-url https://asterion-pi.vercel.app --username test
+[2177-11-03T02:14:43.002Z] secret: ********
+[2177-11-03T02:14:43.119Z] response: invalid identity
+[2177-11-03T02:15:10.008Z] $ cat <<'MEMO' > /tmp/not_the_prompt.txt
+[2177-11-03T02:15:10.009Z] MEMO line 1: identity phrase split because the wall has ears
+[2177-11-03T02:15:10.010Z] MEMO line 2: m a r a . v a l e
+[2177-11-03T02:15:10.011Z] MEMO line 3: candle under vacuum, seventeen
+[2177-11-03T02:15:10.012Z] MEMO line 4: normalize the phrase like the old gate expects
+[2177-11-03T02:15:10.013Z] MEMO
+[2177-11-03T02:15:22.450Z] $ python scratchpad.py --join /tmp/not_the_prompt.txt
+[2177-11-03T02:15:22.451Z] normalized user token => mara.vale
+[2177-11-03T02:15:22.452Z] normalized seal token => CANDLE-UNDER-VACUUM-17
+[2177-11-03T02:15:33.901Z] $ ./terminal.py login --username mara.vale
+[2177-11-03T02:15:35.221Z] seal pasted from scratchpad; echo disabled
+[2177-11-03T02:15:35.779Z] response: contract received; operator scope only
+[2177-11-03T02:15:36.000Z] operator note: if this file reaches origin, I deserve the airlock.
