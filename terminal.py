@@ -64,6 +64,19 @@ def clear_session() -> bool:
         return False
 
 
+def team_headers() -> dict[str, str]:
+    team = os.environ.get("DEAD_ORBIT_TEAM", "").strip()
+    password = os.environ.get("DEAD_ORBIT_TEAM_PASSWORD", "").strip()
+    if not team or not password:
+        raise TerminalError(
+            "Team signal is not configured. Set DEAD_ORBIT_TEAM and DEAD_ORBIT_TEAM_PASSWORD before contacting Lazarus Gate."
+        )
+    return {
+        "X-Dead-Orbit-Team": team,
+        "X-Dead-Orbit-Team-Password": password,
+    }
+
+
 def _response_error(response: requests.Response) -> TerminalError:
     try:
         payload = response.json()
@@ -84,7 +97,7 @@ def api_request(
 ) -> dict[str, Any]:
     resolved_base_url = normalize_base_url(base_url or (session or {}).get("base_url", ""))
     url = urljoin(f"{resolved_base_url}/", path.lstrip("/"))
-    headers: dict[str, str] = {}
+    headers: dict[str, str] = team_headers()
 
     if session is not None:
         token = session.get("sessionToken")
@@ -138,6 +151,7 @@ def cmd_login(args: argparse.Namespace) -> int:
             "sessionToken": payload["sessionToken"],
             "role": payload["role"],
             "contract": payload["contract"],
+            "team": os.environ.get("DEAD_ORBIT_TEAM", "").strip(),
             "loginTimestamp": datetime.now(timezone.utc).isoformat(),
         }
     )
