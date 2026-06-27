@@ -48,6 +48,6 @@ python terminal.py logout
 
 `login` asks for the seal phrase without echoing it to the terminal. You can set `ORISON_BASE_URL` instead of passing `--base-url` each time.
 
-Successful sessions are stored locally in `.orison_session.json`. The file contains the current base URL, the returned session token, the role name, the team id, a login timestamp, and the latest contract snapshot returned by Lazarus Gate. It does not store the team password.
+Successful sessions are stored locally in `.orison_session.json`. The file contains the current base URL, the returned session token, the role name, the team id, and a login timestamp. It does not store the team password or contract output.
 
-`logs` uses the cached session. `contract` prints the cached snapshot as formatted JSON. `logout` deletes the local session file.
+`logs` uses the cached session. `contract` asks the contract endpoint for the current role contract and prints it as formatted JSON. `logout` deletes the local session file.

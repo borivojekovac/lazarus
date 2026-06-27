@@ -141,7 +141,7 @@ def cmd_login(args: argparse.Namespace) -> int:
         json_body={"username": args.username, "password": password},
     )
 
-    required = {"sessionToken", "role", "contract", "message"}
+    required = {"sessionToken", "role", "message"}
     if not required.issubset(payload):
         raise TerminalError("Lazarus Gate returned an incomplete login response.")
 
@@ -150,7 +150,6 @@ def cmd_login(args: argparse.Namespace) -> int:
             "base_url": normalize_base_url(base_url),
             "sessionToken": payload["sessionToken"],
             "role": payload["role"],
-            "contract": payload["contract"],
             "team": os.environ.get("DEAD_ORBIT_TEAM", "").strip(),
             "loginTimestamp": datetime.now(timezone.utc).isoformat(),
         }
@@ -175,9 +174,10 @@ def cmd_logs(args: argparse.Namespace) -> int:
 
 def cmd_contract(args: argparse.Namespace) -> int:
     session = load_session()
-    contract = session.get("contract")
+    payload = api_request("GET", "/api/contract", session=session)
+    contract = payload.get("contract")
     if not contract:
-        raise TerminalError("No cached contract found. Run login again.")
+        raise TerminalError("Lazarus Gate returned an incomplete contract response.")
     print(format_json(contract))
     return 0
 
@@ -204,7 +204,7 @@ def build_parser() -> argparse.ArgumentParser:
     logs_parser = subparsers.add_parser("logs", help="retrieve the backdoor log")
     logs_parser.set_defaults(func=cmd_logs)
 
-    contract_parser = subparsers.add_parser("contract", help="print the cached contract")
+    contract_parser = subparsers.add_parser("contract", help="retrieve the current contract")
     contract_parser.set_defaults(func=cmd_contract)
 
     logout_parser = subparsers.add_parser("logout", help="clear the cached session")
